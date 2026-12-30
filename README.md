@@ -1,46 +1,31 @@
-### Hi there 👋, I'm sCarlosDev
+# Carlos Saelices Pérez
 
-🎓 **DAM Student (Cross-Platform App Development)** based in Alicante, Spain.  
-🚀 Passionate about clean code, backend logic, and AI. <br>
-💡 Former **IT Support Specialist** at NTT Data, now pivoting to **Software Engineering**.
+**IT Product Support at Sysmex España** · Alicante, Spain
 
----
+[Résumé](./Resume.md) · [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez/)
 
-### 🛠️ Tech Stack & Tools
+I work on the IT systems that connect diagnostic instruments to laboratory information systems. As part of the ICS team at **Sysmex España**, I help hospital laboratories in Spain and Portugal get those systems up and running, troubleshoot issues on site and remotely, and build internal tools to automate tasks and analyse incidents.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Azure_AD-0072C6?style=for-the-badge&logo=azure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-</p>
+Before joining Sysmex, I worked in IT support and network operations at **NTT DATA**, where I helped launch a support service in Alicante and trained new team members.
 
----
+## What I build
 
-### 💼 My Background
-I come from a strong background in **IT Support & Network Operations** (NTT Data), where I learned the importance of:
-* ✅ **Agile Methodologies** (Incident Management).
-* 🔒 **Identity Management** (Azure AD).
-* 🤝 **Working under pressure** in critical environments (Vodafone/Cepsa).
+### [Linde](https://github.com/sCarlosDev/Linde) · C# / .NET / WPF
 
-Now, I'm fully focused on mastering **Software Development** (Java/C#).
+I built Linde to look up English phrases while watching a series without switching windows. Press **Alt + T** and type what you think you heard. Add the Spanish subtitle in parentheses as a clue.
 
-📄 **Want to know more?** [Check my full Resume here](./Resume.md)
+For example, `*As the matter of fact (La verdad)` can prompt Linde to suggest *as a matter of fact* and explain why the article changes.
 
----
+[Download for Windows](https://github.com/sCarlosDev/Linde/releases/latest) · [Setup and shortcuts](https://github.com/sCarlosDev/Linde#instalación)
 
-### 🚀 Featured Project
-**🤖 AI Booking Agent (Automation)**
-*An intelligent chatbot integrated with **Telegram** and **PostgreSQL**.*
-* **Tech:** n8n, AI Agents (LLMs), SQL.
-* **Goal:** Automates restaurant reservations by understanding natural language and checking real-time database availability.
+### [Ronda](https://github.com/sCarlosDev/ronda-app) · Java / Spring Boot / Angular
 
----
+A shared order board for office coffee and lunch runs. One person sets the destination and departure time. Colleagues add their items and prices, and the organiser closes the order when it’s time to leave.
 
-📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez/)
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Software development | C#, .NET, WPF, Java, Spring Boot, Angular, SQL, Git |
+| Automation and analysis | PowerShell, Power BI, n8n, PostgreSQL |
+| Systems and support | Windows, TCP/IP, Microsoft Entra ID, Acronis, Macrium, Jira |

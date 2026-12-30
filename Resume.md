@@ -1,77 +1,67 @@
 # Carlos Saelices Pérez
-**Software Developer (In Training) | IT Support Specialist**
 
-📍 Alicante, Spain  
-📧 carlossaelicesperez@gmail.com | 📱 +34 620 10 72 36  
-🔗 [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez) | 🐙 [GitHub](https://github.com/sCarlosDev)
+**IT Product Support · Clinical laboratory systems and software development**
 
----
+Alicante, Spain · [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez/) · [GitHub](https://github.com/sCarlosDev)
 
-## 👤 Professional Profile
-**DAM (Cross-Platform Application Development)** student with solid technical experience at a multinational tech firm (**NTT Data**). Familiar with Cloud Identity Management (**Azure AD**), virtualization, and incident management with **Jira**.
+📧 carlossaelicesperez@gmail.com | 📱 +34 620 10 72 36
 
-I stand out for my **leadership skills in project startup phases** (Ramp-up) and teamwork under **Agile methodologies**. I am looking to apply this professional discipline along with my development knowledge (C#, Java) to grow as a **Backend/Full Stack Developer**.
+## Professional experience
 
----
+### Sysmex España · IT Product Support
 
-## 🛠️ Technical Skills
-| Category | Stack |
-| :--- | :--- |
-| **Languages** | C# & Java (Academic/Intermediate), SQL, HTML5, CSS3, JS |
-| **Tools** | **Jira**, Microsoft Office (Excel), Git & GitHub, VS Code, n8n |
-| **Cloud & Systems** | **Azure Active Directory** (IAM), Virtual Machines, Corporate VPNs |
+**July 2026 – Present** · ICS Department · Full-time
 
----
+- Install, configure and commission IT systems in hospital laboratories across Spain and Portugal.
+- Connect diagnostic instruments to laboratory information systems and troubleshoot communication issues between them.
+- Diagnose and resolve technical incidents on site and remotely, and write procedures for the support team.
+- Develop internal applications to automate routine processes and help the team analyse incidents.
+- Contribute to cybersecurity projects by applying software updates and security patches and hardening equipment configurations.
 
-## 💼 Work Experience
+### NTT DATA Spain · Process Technician, IT Support and Network Operations
 
-### **NTT DATA SPAIN** | Alicante, Spain
-**Process Technician / IT Support** | *Sept 2022 - July 2024*
+**September 2022 – July 2024** · Alicante, Spain · Full-time, remote
 
-*Technical experience in projects for major corporate accounts:*
+- **Cepsa · User support** — Helped launch the user support service in Alicante, defined operating procedures with the team and trained new colleagues. Managed the incident lifecycle and supported users in virtualised environments.
+- **Cepsa · Identity management** — Provisioned and deprovisioned accounts and managed privileged access using Azure Active Directory and Privileged Identity Management (PIM).
+- **Vodafone** — Monitored network services and critical alerts in the Network Operations Centre and tracked incidents in Jira against service-level targets.
+- **Orange** — Coordinated appointments and maintained customer records for the scheduling team.
 
-**User Support Center (CSU) - Cepsa Project**
-* Managed incident lifecycle using **Corporate Ticketing Tools**.
-* **Azure Active Directory** administration: User provisioning/deprovisioning and Privileged Identity Management (PIM).
-* Remote technical support in virtualized environments.
+### Domino’s Pizza · Store Associate
 
-**Network Operation Center (NOC) - Vodafone Project**
-* Proactive monitoring of network services and critical software alerts.
-* Incident management tracking using **Jira**.
+**July 2022 – September 2022** · Alicante, Spain · Part-time
 
-**Admin Dept. - Orange Project**
-* Logistics coordination and massive client data management.
+Served customers and resolved order issues during busy shifts.
 
-🏆 **Key Achievements:**
-* **Project Ramp-up (Cepsa):** Active role in the **deployment and stabilization** of the User Support service in Alicante, defining initial procedures.
-* **Mentoring:** Responsible for the **onboarding and technical training** of new team members, ensuring successful knowledge transfer.
-* **Methodology:** Worked under **Agile** workflows and strict **SLA** compliance.
+## Selected personal projects
 
-### **DOMINO'S PIZZA** | Alicante, Spain
-**Store Associate** | *July 2022 - Sept 2022*
-* Customer service and fast-paced operational problem solving.
+**[Linde](https://github.com/sCarlosDev/Linde) · C#, .NET 10, WPF, Codex CLI**  
+Built and released an English–Spanish translator for Windows. Implemented a global keyboard shortcut, a compact translation panel and a listening practice mode that uses an approximate spelling and an optional subtitle to suggest the original phrase. Added offline tests for input parsing and connection permissions.
 
----
+**[Ronda](https://github.com/sCarlosDev/ronda-app) · Java 21, Spring Boot 4, Angular 21, Spring Data JPA, H2**  
+Built a web app for group food orders. Developed a REST API to open and close orders and add items, and an Angular interface where colleagues can see and join active orders. The prototype uses an in-memory H2 database.
 
-## 🎓 Education
+**Restaurant booking assistant · n8n, Telegram, PostgreSQL**  
+Created a Telegram chatbot that interprets reservation requests in natural language and checks table availability in PostgreSQL.
 
-### **Higher Technician in Cross-Platform Application Development (DAM)**
-**I.E.S. Doctor Balmis** | Alicante | *Currently Enrolled*
+## Technical skills
 
-### **Baccalaureate (Bachillerato)**
-**I.E.S. Doctor Balmis** | Alicante
+| Area | Skills |
+| --- | --- |
+| Development | C#, Java, SQL, JavaScript, HTML, CSS, .NET, Spring Boot, Angular, Git |
+| Automation and reporting | PowerShell, Power BI, Excel, n8n |
+| Infrastructure | Windows administration, TCP/IP, VPNs, virtual machines, backup and recovery with Acronis and Macrium |
+| Security and support | Patch management, system hardening, Microsoft Entra ID (Azure AD), PIM, Jira, technical documentation |
 
----
+## Education
 
-## 🚀 Featured Projects
-**🤖 AI Booking Agent (Automation)**
-*An intelligent chatbot integrated with **Telegram** and **PostgreSQL**.*
-* **Tech:** n8n (Workflow Automation), AI Agents, SQL.
-* **Goal:** Automates restaurant reservations by understanding natural language and checking real-time database availability.
+**Cross-Platform Application Development (DAM)** · Higher vocational programme, in progress  
+IES Doctor Balmis, Alicante
 
----
+**Bachillerato** · Upper secondary education  
+IES Doctor Balmis, Alicante
 
-## 🗣️ Languages
-* **Spanish:** Native.
-* **Valencian:** Native.
-* **English:** B2 (Upper Intermediate).
+## Languages
+
+Spanish and Valencian · Native  
+English · B2 (upper intermediate)
