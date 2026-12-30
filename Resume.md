@@ -2,9 +2,7 @@
 
 **IT Product Support · Clinical laboratory systems and software development**
 
-Alicante, Spain · [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez/) · [GitHub](https://github.com/sCarlosDev)
-
-📧 carlossaelicesperez@gmail.com | 📱 +34 620 10 72 36
+Alicante, Spain · [carlossaelicesperez@gmail.com](mailto:carlossaelicesperez@gmail.com) · [LinkedIn](https://www.linkedin.com/in/carlossaelicesperez/)
 
 ## Professional experience
 
